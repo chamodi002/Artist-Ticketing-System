@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Next.js
+.next/
+out/
+
+# Node
+node_modules/
+
+# Environment
+.env.local
+
+# Archives
+*.rar
+*.zip
